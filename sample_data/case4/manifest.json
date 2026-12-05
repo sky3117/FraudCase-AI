@@ -1,0 +1,19 @@
+{
+  "customer_name": "Karan Mehta",
+  "phone": "+91 99880 10120",
+  "lang": "en",
+  "incident_date": "2026-11-19",
+  "files": [
+    "transactions.csv",
+    "complaint.txt"
+  ],
+  "reference": {
+    "ordered_txn_ids": [
+      "UPI26111993658"
+    ],
+    "times": {
+      "UPI26111993658": "2026-11-19T20:12:09"
+    },
+    "expected_discrepancy_types": []
+  }
+}

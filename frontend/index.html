@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FraudCase | Payment fraud investigation desk</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230C0C0B'/%3E%3Ccircle cx='15' cy='15' r='7' fill='none' stroke='%23E8D18B' stroke-width='2.4'/%3E%3Cpath d='M20.5 20.5L26 26' stroke='%23E8D18B' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side" id="side">
+    <a class="brand" href="#/dashboard" aria-label="FraudCase home">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="15" cy="15" r="7" fill="none" stroke="#E8D18B" stroke-width="2.4"/><path d="M20.5 20.5L26 26" stroke="#E8D18B" stroke-width="2.6" stroke-linecap="round"/><path d="M11.5 15.2l2.4 2.4 4-4.6" fill="none" stroke="#B5A16B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>FraudCase</b><small>Investigation desk</small></span>
+    </a>
+    <nav id="nav">
+      <a href="#/dashboard" data-nav="dashboard"><i data-i="grid"></i>Dashboard</a>
+      <a href="#/cases" data-nav="cases"><i data-i="folder"></i>Cases</a>
+      <a href="#/new" data-nav="new"><i data-i="plus"></i>New case</a>
+      <a href="#/patterns" data-nav="patterns"><i data-i="net"></i>Cross-case patterns</a>
+      <a href="#/rules" data-nav="rules"><i data-i="sliders"></i>Risk rules</a>
+      <a href="#/settings" data-nav="settings"><i data-i="gear"></i>Nexus AI &amp; safety</a>
+    </nav>
+    <div class="side-foot">
+      <label class="who">Signed in as
+        <input id="analystName" value="Shailesh" spellcheck="false" aria-label="Analyst name">
+      </label>
+      <a class="portal-link" href="#/portal"><i data-i="user"></i>Open customer portal</a>
+      <div class="mode" id="modeTag"></div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="portal-bar" id="portalBar">
+      <a class="brand" href="#/portal"><svg viewBox="0 0 32 32" width="26" height="26"><circle cx="15" cy="15" r="7" fill="none" stroke="#E8D18B" stroke-width="2.4"/><path d="M20.5 20.5L26 26" stroke="#E8D18B" stroke-width="2.6" stroke-linecap="round"/></svg><span><b>FraudCase</b><small>Customer help</small></span></a>
+      <a class="btn ghost" href="#/dashboard">Staff sign-in</a>
+    </header>
+    <div id="view" class="view" tabindex="-1"></div>
+  </main>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

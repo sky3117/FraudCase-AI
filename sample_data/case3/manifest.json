@@ -1,0 +1,22 @@
+{
+  "customer_name": "Neha Gupta",
+  "phone": "+91 91230 80904",
+  "lang": "en",
+  "incident_date": "2026-11-18",
+  "files": [
+    "transactions.csv",
+    "payment_1.png",
+    "complaint.txt"
+  ],
+  "reference": {
+    "ordered_txn_ids": [
+      "UPI26111898576",
+      "UPI26111824776"
+    ],
+    "times": {
+      "UPI26111898576": "2026-11-18T11:04:40",
+      "UPI26111824776": "2026-11-18T11:08:30"
+    },
+    "expected_discrepancy_types": []
+  }
+}

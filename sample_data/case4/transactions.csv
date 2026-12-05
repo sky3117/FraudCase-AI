@@ -1,0 +1,35 @@
+txn_id,timestamp,amount,direction,payee_vpa,payee_name,channel,status,balance_after
+UPI26102420350,2026-10-24 05:02:44,240.00,debit,swiggy@icici,Swiggy,UPI,success,-20170.00
+UPI26102463178,2026-10-24 08:35:31,120.00,debit,zomato@hdfcbank,Zomato,UPI,success,-20290.00
+UPI26102493221,2026-10-24 11:32:17,420.00,debit,bigbasket@axisbank,BigBasket,UPI,success,-20710.00
+UPI26102499562,2026-10-24 14:44:08,420.00,debit,jio.prepaid@ybl,Jio Prepaid,UPI,success,-21130.00
+UPI26102462755,2026-10-24 16:44:55,150.00,debit,zomato@hdfcbank,Zomato,UPI,success,-21280.00
+UPI26102460081,2026-10-24 17:16:08,240.00,debit,pspcl.electricity@sbi,PSPCL Electricity,UPI,success,-21520.00
+UPI26102485390,2026-10-24 20:59:38,310.00,debit,uber.india@axisbank,Uber India,UPI,success,-21830.00
+UPI26102492884,2026-10-24 23:33:07,310.00,debit,ramesh.dairy@paytm,Ramesh Dairy,UPI,success,-22140.00
+UPI26102576534,2026-10-25 02:20:58,420.00,debit,amazonpay@apl,Amazon Pay,UPI,success,-22560.00
+UPI26102568849,2026-10-25 05:09:58,120.00,debit,citymetro.recharge@okaxis,City Metro Recharge,UPI,success,-22680.00
+UPI26102638798,2026-10-26 10:49:32,2200.00,debit,pspcl.electricity@sbi,PSPCL Electricity,UPI,success,-24880.00
+UPI26102638924,2026-10-26 12:01:14,1250.00,debit,zomato@hdfcbank,Zomato,UPI,success,-26130.00
+UPI26102830495,2026-10-28 14:49:44,420.00,debit,uber.india@axisbank,Uber India,UPI,success,-26550.00
+UPI26102929345,2026-10-29 21:18:39,120.00,debit,bigbasket@axisbank,BigBasket,UPI,success,-26670.00
+UPI26103110668,2026-10-31 17:06:17,120.00,debit,uber.india@axisbank,Uber India,UPI,success,-26790.00
+UPI26110153746,2026-11-01 13:24:06,780.00,debit,amazonpay@apl,Amazon Pay,UPI,success,-27570.00
+UPI26110250794,2026-11-02 10:16:47,2500.00,debit,jio.prepaid@ybl,Jio Prepaid,UPI,success,-30070.00
+UPI26110211812,2026-11-02 18:52:43,2200.00,debit,ramesh.dairy@paytm,Ramesh Dairy,UPI,success,-32270.00
+UPI26110380214,2026-11-03 13:53:30,1250.00,debit,amazonpay@apl,Amazon Pay,UPI,success,-33520.00
+UPI26110537770,2026-11-05 09:02:11,62000.00,credit,acme.payroll@icici,ACME PAYROLL,UPI,success,28480.00
+UPI26110589665,2026-11-05 10:00:14,1250.00,debit,swiggy@icici,Swiggy,UPI,success,27230.00
+UPI26110526955,2026-11-05 11:30:29,1250.00,debit,uber.india@axisbank,Uber India,UPI,success,25980.00
+UPI26110731830,2026-11-07 16:18:22,560.00,debit,jio.prepaid@ybl,Jio Prepaid,UPI,success,25420.00
+UPI26110834635,2026-11-08 13:07:53,1250.00,debit,jio.prepaid@ybl,Jio Prepaid,UPI,success,24170.00
+UPI26110981254,2026-11-09 20:03:43,120.00,debit,amazonpay@apl,Amazon Pay,UPI,success,24050.00
+UPI26111012050,2026-11-10 18:47:53,1250.00,debit,swiggy@icici,Swiggy,UPI,success,22800.00
+UPI26111120120,2026-11-11 12:04:00,310.00,debit,ramesh.dairy@paytm,Ramesh Dairy,UPI,success,22490.00
+UPI26111225810,2026-11-12 18:43:12,310.00,debit,swiggy@icici,Swiggy,UPI,success,22180.00
+UPI26111422453,2026-11-14 09:32:48,960.00,debit,uber.india@axisbank,Uber India,UPI,success,21220.00
+UPI26111561298,2026-11-15 12:31:19,560.00,debit,ramesh.dairy@paytm,Ramesh Dairy,UPI,success,20660.00
+UPI26111679933,2026-11-16 15:04:20,150.00,debit,pspcl.electricity@sbi,PSPCL Electricity,UPI,success,20510.00
+UPI26111775723,2026-11-17 09:59:28,1800.00,debit,ramesh.dairy@paytm,Ramesh Dairy,UPI,success,18710.00
+UPI26111816705,2026-11-18 09:17:57,310.00,debit,bigbasket@axisbank,BigBasket,UPI,success,18400.00
+UPI26111993658,2026-11-19 20:12:09,1850.00,debit,gadgetzone.store@ybl,GADGET ZONE,UPI,success,16550.00
